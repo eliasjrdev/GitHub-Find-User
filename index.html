@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Find</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-container">
+        <div class="header-content">
+            <h1 class="main-title">
+                GitHub Find
+            </h1>
+            <img src="assets/logoGitHub.png" alt="imagem GitHub Logo">
+        </div>
+    </header>
+    <main>
+        <form class="search-for-user-form" >
+            <input type="text" placeholder="Buscar por nome do usuário" class="username-input">
+            <button type="submit">Buscar</button>
+        </form>
+
+        <section class="user-data-container hide">
+            <div class="user-data-content">
+                <img src="" alt="imagem do usuario" class="user-avatar">
+
+                <div class="user-data">
+                    <div class="user-info">
+                        Nome:
+                        <span class="user-name">Elias Costa</span>
+                    </div>
+
+                    <div class="user-info">
+                        Username:
+                        <span class="user-login">Eliasjrcosta</span>
+                    </div>
+
+                    <div class="user-info">
+                        Seguidores:
+                        <span class="user-followers">20</span>
+                    </div>
+
+                    <div class="user-info">
+                        Biografia:
+                        <span class="user-bio">Elias Costa Biografia</span>
+                    </div>
+                </div>
+            </div>
+            <div class="user-repo-container">
+                <h2>Repositórios atualizados recentemente</h2>
+
+                <ul class="user-repo-content">
+                    
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="index.js" async></script>
+</body>
+</html>
